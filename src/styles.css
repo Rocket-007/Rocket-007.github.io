@@ -1285,3 +1285,48 @@ footer {
     transition-duration: .01ms !important
   }
 }
+
+/* ==============================
+   TYPOGRAPHY SPACING IMPROVEMENTS
+================================ */
+
+/* Improve readability of normal text */
+p,
+.hero-intro,
+.section-aside,
+.project-summary,
+.about-body p,
+.experience-list article div > p,
+.modal-description,
+.detail-block > p {
+  letter-spacing: 0.005em;
+  word-spacing: 0.04em;
+}
+
+
+
+/* Relax spacing on large headings */
+.hero h1 {
+  letter-spacing: -0.045em;
+}
+
+.section-heading h2 {
+  letter-spacing: -0.035em;
+}
+
+.about-lead {
+  letter-spacing: -0.025em;
+}
+
+.contact-section h2 {
+  letter-spacing: -0.05em;
+}
+
+/* Project titles */
+.project-card-meta h3 {
+  letter-spacing: -0.02em;
+}
+
+.modal-details h2 {
+  letter-spacing: -0.035em;
+}
