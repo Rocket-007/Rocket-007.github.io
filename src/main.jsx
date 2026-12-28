@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, X, Code, RectangleHorizontalPlay, Mail, ExternalLink, Play, Code2, Sparkles, CatIcon } from 'lucide-react'
+import { SiGithub } from '@icons-pack/react-simple-icons'
 import { projects } from './data/projects'
 import './styles.css'
 
