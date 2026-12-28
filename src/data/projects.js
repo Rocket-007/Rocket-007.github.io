@@ -18,7 +18,7 @@ export const projects = [
     videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/word-bot'}], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
   },
   {
-    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software', year: '2023', featured: false,
+    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software & apps', year: '2023', featured: false,
     description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
     role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
     gallery: ['SomethingChat/register.png','SomethingChat/login.png','SomethingChat/public_chat.png','SomethingChat/public_chat_2.png','SomethingChat/rooms.png','SomethingChat/rooms_braintrust.png'].map(img),
@@ -78,7 +78,7 @@ export const projects = [
     videos: ['2oAG8zTst6A','Oqf9e1d2TeY','hGScMlX66kI','0xd21RmUu1s']
   },
   {
-    id: 'python', number: '12', title: 'Python Experiments', category: 'Software', year: '—', featured: false,
+    id: 'python', number: '12', title: 'Python Experiments', category: 'Software & apps', year: '—', featured: false,
     description: 'A collection of small scripts and first-year college programming exercises.',
     role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'), gallery: [img('dummy_thumbnail_python_img.png')]
   },

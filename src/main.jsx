@@ -20,7 +20,7 @@ import { SiGithub } from '@icons-pack/react-simple-icons';
 import { projects } from './data/projects';
 import './styles.css';
 
-const filters = ['All work', 'Game development', 'Software', '3D & motion'];
+const filters = ['All work', 'Web development', 'Software & apps', 'Game development', '3D & motion'];
 
 function ProjectCard({ project, index, onOpen }) {
   return (
