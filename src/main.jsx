@@ -39,7 +39,7 @@ function ProjectCard({ project, index, onOpen }) {
         <span className="view-project">
           View project <ArrowUpRight size={15} />
         </span>
-        <span className="project-index">{project.number}</span>
+        {/* <span className="project-index">{project.number}</span> */}
       </div>
 
       <div className="project-card-meta">
@@ -120,7 +120,7 @@ function ProjectModal({ project, onClose, onMove }) {
       >
         <header className="modal-top">
           <span className="eyebrow">
-            PROJECT {project.number}  {/* / SELECTED WORK */}
+            PROJECT: {project.title}  {/* / SELECTED WORK */}
           </span>
           <button
             className="icon-button"
