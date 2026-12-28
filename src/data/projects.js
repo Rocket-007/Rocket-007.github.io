@@ -3,7 +3,7 @@ const img = (path) => `${import.meta.env.BASE_URL}images/${path}`
 // Add new work here. The cards and project viewer are generated from this list.
 export const projects = [
   {
-    id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: true,
+    id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: false,
     description: 'A side-scrolling endless runner created for the Maliyo Game Jam, where it earned a first-place finish.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('AfroFloorRunner_img.png'),
     gallery: [img('AfroFloorRunner/game.png'), img('AfroFloorRunner/mainMenu.png'), img('AfroFloorRunner/gameOver.png')],
@@ -11,21 +11,21 @@ export const projects = [
     github: 'https://github.com/Rocket-007/Afro-Floor-Runner', note: 'A first-place winning entry for the 2023 Maliyo Summer Game Jam.'
   },
   {
-    id: 'crossbot', number: '02', title: 'CrossBot', category: 'Game development', year: '2022', featured: true,
+    id: 'crossbot', number: '02', title: 'CrossBot', category: 'Game development', year: '2022', featured: false,
     description: 'A crossword puzzle game with more than 100 levels, designed to keep players solving for hours.',
     role: 'Game design & development', tools: ['Godot', 'GDScript'], cover: img('crossbot_img.png'),
     gallery: ['CrossBot/crossbot_mainMenu_screen.png','CrossBot/crossbot_levelSelect_screen.png','CrossBot/crossbot_game_screen.png','CrossBot/crossbot_game_levelComplete_screen.png','CrossBot/1.png','CrossBot/2.png'].map(img),
     videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
   },
   {
-    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software', year: '2023', featured: true,
+    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software', year: '2023', featured: false,
     description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
     role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
     gallery: ['SomethingChat/register.png','SomethingChat/login.png','SomethingChat/public_chat.png','SomethingChat/public_chat_2.png','SomethingChat/rooms.png','SomethingChat/rooms_braintrust.png'].map(img),
     videos: ['4GK0-CyN26I', '-M2kGyBO2YI'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/somethingchat'}], github: 'https://github.com/Rocket-007/SomethingChat'
   },
   {
-    id: 'where-to', number: '04', title: 'Where To?', category: 'Game development', year: '2020', featured: true,
+    id: 'where-to', number: '04', title: 'Where To?', category: 'Game development', year: '2020', featured: false,
     description: 'A temple-runner-inspired game experiment using a MODE-7 perspective effect.',
     role: 'Game development', tools: ['LÖVE2D', 'Lua', 'GLSL'], cover: img('whereTo_img.gif'),
     gallery: ['WhereTo/gameHome.png','WhereTo/gameMain1.gif','WhereTo/gameMain3.png','WhereTo/gameCharacterSelect.png','WhereTo/gameCredits.png'].map(img),
@@ -58,8 +58,8 @@ export const projects = [
     links: [{label:'Project page',url:'https://rocket-007.github.io/BIO_page.html'}]
   },
   {
-    id: 'blender-donut', number: '09', title: 'The Blender Donut', category: '3D & motion', year: '2024', featured: true,
-    description: 'My first 3D project: completing the classic Blender donut journey from modelling to a finished render.',
+    id: 'blender-donut', number: '09', title: 'The Blender Donut', category: '3D & motion', year: '2024', featured: false,
+    description: 'My first 3D project: completing the classic Blender donut journey, from modelling to a finished render.',
     role: '3D modelling & rendering', tools: ['Blender'], cover: img('blenderDonut_img.png'),
     gallery: ['blenderDonut/blenderDonut_img.png','blenderDonut/Screenshot (20).png','blenderDonut/Screenshot (29).png','blenderDonut/Screenshot (38).png','blenderDonut/Screenshot (45).png'].map(img),
     videos: ['9fsaKzdshHw']
@@ -71,7 +71,7 @@ export const projects = [
     videos: ['BVAqUBrvhd8','ZUwU2kBfAKk','E2WqwCHC2TU']
   },
   {
-    id: 'yappi', number: '11', title: 'Yappi Course Projects', category: '3D & motion', year: '2025', featured: true,
+    id: 'yappi', number: '11', title: 'Yappi Course Projects', category: '3D & motion', year: '2025', featured: false,
     description: 'A collection of modelling and animation exercises from Yappi’s post-production course.',
     role: '3D modelling & animation', tools: ['Blender'], cover: img('YappiProjects/Art Easel Yappi.gif'),
     gallery: ['YappiProjects/Art Easel Yappi.gif','YappiProjects/Gnome.gif','YappiProjects/Plant Pot Yappi.gif','YappiProjects/Sky Walk Cycle.gif','YappiProjects/Art Easel Yappi.png','YappiProjects/Gnome.png'].map(img),
@@ -86,5 +86,11 @@ export const projects = [
     id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '—', featured: false,
     description: 'Small games and experiments created while exploring game development with Python.',
     role: 'Game development', tools: ['Python', 'Pygame'], cover: img('dummy_thumbnail_pygame_img_xl.png'), gallery: [img('dummy_thumbnail_pygame_img_xl.png'), img('dummy_thumbnail_pygame_img_sm.png')]
+  }
+  ,
+  {
+    id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
+    description: 'Responsive and functional Todo app built with React-JS.',
+    role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('dummy_thumbnail_pygame_img_xl.png'), gallery: [img('dummy_thumbnail_pygame_img_xl.png'), img('dummy_thumbnail_pygame_img_sm.png')]
   }
 ]

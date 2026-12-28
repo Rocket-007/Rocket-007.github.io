@@ -55,7 +55,7 @@ function ProjectCard({ project, index, onOpen }) {
       <p className="project-summary">{project.description}</p>
 
       <div className="tag-row">
-        {project.tools.slice(0, 3).map((tool) => (
+        {project.tools.slice(0, 4).map((tool) => (
           <span className="tag" key={tool}>
             {tool}
           </span>
