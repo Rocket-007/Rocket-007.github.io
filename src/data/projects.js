@@ -1,0 +1,90 @@
+const img = (path) => `${import.meta.env.BASE_URL}images/${path}`
+
+// Add new work here. The cards and project viewer are generated from this list.
+export const projects = [
+  {
+    id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: true,
+    description: 'A side-scrolling endless runner created for the Maliyo Game Jam, where it earned a first-place finish.',
+    role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('AfroFloorRunner_img.png'),
+    gallery: [img('AfroFloorRunner/game.png'), img('AfroFloorRunner/mainMenu.png'), img('AfroFloorRunner/gameOver.png')],
+    links: [{ label: 'Game jam entry', url: 'https://itch.io/jam/2023-maliyo-summer-game-jam/rate/2197174' }],
+    github: 'https://github.com/Rocket-007/Afro-Floor-Runner', note: 'A first-place winning entry for the 2023 Maliyo Summer Game Jam.'
+  },
+  {
+    id: 'crossbot', number: '02', title: 'CrossBot', category: 'Game development', year: '2022', featured: true,
+    description: 'A crossword puzzle game with more than 100 levels, designed to keep players solving for hours.',
+    role: 'Game design & development', tools: ['Godot', 'GDScript'], cover: img('crossbot_img.png'),
+    gallery: ['CrossBot/crossbot_mainMenu_screen.png','CrossBot/crossbot_levelSelect_screen.png','CrossBot/crossbot_game_screen.png','CrossBot/crossbot_game_levelComplete_screen.png','CrossBot/1.png','CrossBot/2.png'].map(img),
+    videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
+  },
+  {
+    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software', year: '2023', featured: true,
+    description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
+    role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
+    gallery: ['SomethingChat/register.png','SomethingChat/login.png','SomethingChat/public_chat.png','SomethingChat/public_chat_2.png','SomethingChat/rooms.png','SomethingChat/rooms_braintrust.png'].map(img),
+    videos: ['4GK0-CyN26I', '-M2kGyBO2YI'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/somethingchat'}], github: 'https://github.com/Rocket-007/SomethingChat'
+  },
+  {
+    id: 'where-to', number: '04', title: 'Where To?', category: 'Game development', year: '2020', featured: true,
+    description: 'A temple-runner-inspired game experiment using a MODE-7 perspective effect.',
+    role: 'Game development', tools: ['LÖVE2D', 'Lua', 'GLSL'], cover: img('whereTo_img.gif'),
+    gallery: ['WhereTo/gameHome.png','WhereTo/gameMain1.gif','WhereTo/gameMain3.png','WhereTo/gameCharacterSelect.png','WhereTo/gameCredits.png'].map(img),
+    videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/word-bot'}]
+  },
+  {
+    id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,
+    description: 'A colourful 2D platform shooter and an early game project made while learning LÖVE2D and programming on a phone.',
+    role: 'Solo developer', tools: ['LÖVE2D', 'Lua'], cover: img('2d-Blobs_img.png'),
+    gallery: ['2dBlobs/2d-Blobs_mainMenu_screen.png','2dBlobs/2d-Blobs_singleplayerModes_screen.png','2dBlobs/2d-Blobs_characterSelect_screen.png','2dBlobs/2d-Blobs_survivalGame_screen.png','2dBlobs/2d-Blobs_credits_screen.png','2dBlobs/2d-Blobs_survivalDebug_screen_0.png','2dBlobs/2d-Blobs_DroidEditCode_screen.png'].map(img),
+    github: 'https://github.com/Rocket-007/2d-Blobs', links: [{label:'Download APK',url:'https://github.com/Rocket-007/2d-Blobs/releases/download/v1.0/2D_Blobs.apk'}]
+  },
+  {
+    id: 'ballsbeat', number: '06', title: 'BallsBeat', category: 'Game development', year: '2023', featured: false,
+    description: 'A game jam project made after roughly one month of learning the Godot engine.',
+    role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('ballsbeat_img.png'),
+    gallery: ['Ballsbeat/mainMenu.png','Ballsbeat/options.png','Ballsbeat/gameover.png'].map(img), videos: ['E72rzse0YwY'], github: 'https://github.com/Rocket-007/BALLSBEAT-first-game-jam-',
+    links: [{label:'Game jam',url:'https://itch.io/jam/gameup-africa-jam-2022'}]
+  },
+  {
+    id: 'we-draw', number: '07', title: 'WeDraw', category: 'Game development', year: '—', featured: false,
+    description: 'A multiplayer drawing project built as an experiment in shared creative play.',
+    role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('image_1.jpg'), gallery: [img('image_1.jpg')],
+    links: [{label:'Project page',url:'https://rocket-007.github.io/WeDraw_page.html'}]
+  },
+  {
+    id: 'bio', number: '08', title: 'BIO — Battle It Out', category: 'Game development', year: '—', featured: false,
+    description: 'A multiplayer 2D platform shooter concept focused on competitive play.',
+    role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('image_1.jpg'), gallery: [img('image_1.jpg')],
+    links: [{label:'Project page',url:'https://rocket-007.github.io/BIO_page.html'}]
+  },
+  {
+    id: 'blender-donut', number: '09', title: 'The Blender Donut', category: '3D & motion', year: '2024', featured: true,
+    description: 'My first 3D project: completing the classic Blender donut journey from modelling to a finished render.',
+    role: '3D modelling & rendering', tools: ['Blender'], cover: img('blenderDonut_img.png'),
+    gallery: ['blenderDonut/blenderDonut_img.png','blenderDonut/Screenshot (20).png','blenderDonut/Screenshot (29).png','blenderDonut/Screenshot (38).png','blenderDonut/Screenshot (45).png'].map(img),
+    videos: ['9fsaKzdshHw']
+  },
+  {
+    id: 'rocket-logo', number: '10', title: 'Rocket007 Logo Intro', category: '3D & motion', year: '2025', featured: false,
+    description: 'An early Blender logo animation and motion-design experiment.',
+    role: '3D design & animation', tools: ['Blender'], cover: img('BlenderRocket007_img.jpg'), gallery: [img('BlenderRocket007_img.jpg')],
+    videos: ['BVAqUBrvhd8','ZUwU2kBfAKk','E2WqwCHC2TU']
+  },
+  {
+    id: 'yappi', number: '11', title: 'Yappi Course Projects', category: '3D & motion', year: '2025', featured: true,
+    description: 'A collection of modelling and animation exercises from Yappi’s post-production course.',
+    role: '3D modelling & animation', tools: ['Blender'], cover: img('YappiProjects/Art Easel Yappi.gif'),
+    gallery: ['YappiProjects/Art Easel Yappi.gif','YappiProjects/Gnome.gif','YappiProjects/Plant Pot Yappi.gif','YappiProjects/Sky Walk Cycle.gif','YappiProjects/Art Easel Yappi.png','YappiProjects/Gnome.png'].map(img),
+    videos: ['2oAG8zTst6A','Oqf9e1d2TeY','hGScMlX66kI','0xd21RmUu1s']
+  },
+  {
+    id: 'python', number: '12', title: 'Python Experiments', category: 'Software', year: '—', featured: false,
+    description: 'A collection of small scripts and first-year college programming exercises.',
+    role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'), gallery: [img('dummy_thumbnail_python_img.png')]
+  },
+  {
+    id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '—', featured: false,
+    description: 'Small games and experiments created while exploring game development with Python.',
+    role: 'Game development', tools: ['Python', 'Pygame'], cover: img('dummy_thumbnail_pygame_img_xl.png'), gallery: [img('dummy_thumbnail_pygame_img_xl.png'), img('dummy_thumbnail_pygame_img_sm.png')]
+  }
+]
