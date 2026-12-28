@@ -15,7 +15,7 @@ export const projects = [
     description: 'A crossword puzzle game with more than 100 levels, designed to keep players solving for hours.',
     role: 'Game design & development', tools: ['Godot', 'GDScript'], cover: img('crossbot_img.png'),
     gallery: ['CrossBot/crossbot_mainMenu_screen.png','CrossBot/crossbot_levelSelect_screen.png','CrossBot/crossbot_game_screen.png','CrossBot/crossbot_game_levelComplete_screen.png','CrossBot/1.png','CrossBot/2.png'].map(img),
-    videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
+    videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/word-bot'}], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
   },
   {
     id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software', year: '2023', featured: false,
@@ -91,6 +91,7 @@ export const projects = [
   {
     id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
     description: 'Responsive and functional Todo app built with React-JS.',
-    role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('dummy_thumbnail_pygame_img_xl.png'), gallery: [img('dummy_thumbnail_pygame_img_xl.png'), img('dummy_thumbnail_pygame_img_sm.png')]
+    role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('react-todo-app.gif'), gallery: [img('react-todo-app.gif'), img('react-todo-app.png'), img('ReactTodoApp/react-todo-app open.png'), img('ReactTodoApp/react-todo-app completed.png')],
+    github: 'https://github.com/Rocket-007/todo-app', links: [{label:'Live site',url:'https://todo-app-rocket007.netlify.app'}]
   }
 ]
