@@ -120,7 +120,7 @@ function ProjectModal({ project, onClose, onMove }) {
       >
         <header className="modal-top">
           <span className="eyebrow">
-            PROJECT {project.number} / SELECTED WORK
+            PROJECT {project.number}  {/* / SELECTED WORK */}
           </span>
           <button
             className="icon-button"
