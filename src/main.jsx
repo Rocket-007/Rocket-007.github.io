@@ -614,6 +614,7 @@ function App() {
         {selected && (
           <ProjectModal
             key={selected.id}
+            //key="project-modal" // remove Modal flashing on_next_project
             project={selected}
             onClose={() => setSelected(null)}
             onMove={openNext}
