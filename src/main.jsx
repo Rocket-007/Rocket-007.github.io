@@ -287,6 +287,12 @@ function App() {
   );
 
   const featured = projects.filter((project) => project.featured);
+  const topProjects = featured.slice(0, 2);
+
+  const gridProjects =
+    filter === 'All work'
+      ? shown.filter((project) => !topProjects.includes(project))
+      : shown;
 
   const openNext = (direction) => {
     const index = projects.findIndex((project) => project.id === selected.id);
@@ -419,21 +425,14 @@ function App() {
           </div>
 
           <div className="project-grid">
-            {shown
-              .filter(
-                (project) =>
-                  !featured
-                    .slice(0, 2)
-                    .some((featuredProject) => featuredProject.id === project.id),
-              )
-              .map((project, index) => (
-                <ProjectCard
-                  key={project.id}
-                  project={project}
-                  index={index}
-                  onOpen={setSelected}
-                />
-              ))}
+            {gridProjects.map((project, index) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                index={index}
+                onOpen={setSelected}
+              />
+            ))}
           </div>
         </section>
 
