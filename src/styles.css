@@ -1330,3 +1330,35 @@ p,
 .modal-details h2 {
   letter-spacing: -0.035em;
 }
+
+/* Keep "Next project" pinned to the bottom of the modal */
+.modal-details {
+  padding-bottom: 0; /* stops the bar shifting at the end of the scroll */
+}
+
+.modal-next {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  padding-bottom: 20px;
+  background: #151713; /* hides content scrolling behind it */
+}
+
+@media (max-width: 640px) {
+  .project-modal {
+    position: relative;
+  }
+
+  .modal-content {
+    padding-bottom: 70px; /* room so the bar doesn't cover content */
+  }
+
+  .modal-next {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin-top: 0;
+    padding: 16px 18px;
+  }
+}
