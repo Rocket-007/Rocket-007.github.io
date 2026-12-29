@@ -7,7 +7,7 @@ export const projects = [
     description: 'A side-scrolling endless runner created for the Maliyo Game Jam, where it earned a first-place finish.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('AfroFloorRunner_img.png'),
     gallery: [img('AfroFloorRunner/game.png'), img('AfroFloorRunner/mainMenu.png'), img('AfroFloorRunner/gameOver.png')],
-    links: [{ label: 'Game jam entry', url: 'https://itch.io/jam/2023-maliyo-summer-game-jam/rate/2197174' }],
+    links: [{ label: 'Game jam entry', url: 'https://itch.io/jam/2023-maliyo-summer-game-jam/rate/2197174' }, {label:'Play / download',url:'https://rocket-007.itch.io/afro-floor-runner'}],
     github: 'https://github.com/Rocket-007/Afro-Floor-Runner', note: 'A first-place winning entry for the 2023 Maliyo Summer Game Jam.'
   },
   {
@@ -34,7 +34,7 @@ export const projects = [
   {
     id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,
     description: 'A colourful 2D platform shooter and an early game project made while learning LÖVE2D and programming on a phone.',
-    role: 'Solo developer', tools: ['LÖVE2D', 'Lua'], cover: img('2d-Blobs_img.png'),
+    role: 'Programming & design (art with Rampage)', tools: ['LÖVE2D', 'Lua'], cover: img('2d-Blobs_img.png'),
     gallery: ['2dBlobs/2d-Blobs_mainMenu_screen.png','2dBlobs/2d-Blobs_singleplayerModes_screen.png','2dBlobs/2d-Blobs_characterSelect_screen.png','2dBlobs/2d-Blobs_survivalGame_screen.png','2dBlobs/2d-Blobs_credits_screen.png','2dBlobs/2d-Blobs_survivalDebug_screen_0.png','2dBlobs/2d-Blobs_DroidEditCode_screen.png'].map(img),
     github: 'https://github.com/Rocket-007/2d-Blobs', links: [{label:'Download APK',url:'https://github.com/Rocket-007/2d-Blobs/releases/download/v1.0/2D_Blobs.apk'}]
   },
@@ -43,7 +43,7 @@ export const projects = [
     description: 'A game jam project made after roughly one month of learning the Godot engine.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('ballsbeat_img.png'),
     gallery: ['Ballsbeat/mainMenu.png','Ballsbeat/options.png','Ballsbeat/gameover.png'].map(img), videos: ['E72rzse0YwY'], github: 'https://github.com/Rocket-007/BALLSBEAT-first-game-jam-',
-    links: [{label:'Game jam',url:'https://itch.io/jam/gameup-africa-jam-2022'}]
+    links: [{label:'Game jam',url:'https://itch.io/jam/gameup-africa-jam-2022'}, {label:'Play / download',url:'https://rocket-007.itch.io/ballsbeat-first-jam-2022-godot'}]
   },
   {
     id: 'we-draw', number: '07', title: 'WeDraw', category: 'Game development', year: '—', featured: false,
