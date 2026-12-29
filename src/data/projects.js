@@ -29,7 +29,7 @@ export const projects = [
     description: 'A temple-runner-inspired game experiment using a MODE-7 perspective effect.',
     role: 'Game development', tools: ['LÖVE2D', 'Lua', 'GLSL'], cover: img('whereTo_img.gif'),
     gallery: ['WhereTo/gameHome.png','WhereTo/gameMain1.gif','WhereTo/gameMain3.png','WhereTo/gameCharacterSelect.png','WhereTo/gameCredits.png'].map(img),
-    videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/word-bot'}]
+    videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/whereto'}]
   },
   {
     id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,
