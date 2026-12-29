@@ -244,7 +244,7 @@ function ProjectModal({ project, onClose, onMove }) {
             <div className="detail-links">
               {project.github && (
                 <a href={project.github} target="_blank" rel="noreferrer">
-                  <CatIcon size={16} /> Source code <ExternalLink size={13} />
+                  <SiGithub size={16} /> Source code <ExternalLink size={13} />
                 </a>
               )}
 
@@ -478,7 +478,7 @@ function App() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <CatIcon size={16} /> Github <ArrowUpRight size={13} />
+                  <SiGithub size={16} /> Github <ArrowUpRight size={13} />
                 </a>
                 <a
                   href="https://www.youtube.com/@rocket007"
