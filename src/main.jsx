@@ -378,7 +378,7 @@ function App() {
         <section className="work-section section-wrap" id="work">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">01 / SELECTED WORK</p>
+              <p className="eyebrow">01 / FEATURED WORK</p>
               <h2>
                 Things I've <span className="muted-heading">made.</span>
               </h2>
