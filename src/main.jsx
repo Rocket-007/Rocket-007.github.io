@@ -361,6 +361,7 @@ function App() {
           <a href="#work">Work</a>
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
         </nav>
 
         <a className="availability" href="mailto:obinnangwu3@gmail.com">
@@ -619,7 +620,7 @@ function App() {
           </div>
         </section>
 
-        <section className="contact-section section-wrap">
+        <section className="contact-section section-wrap" id="contact">
           <p className="eyebrow">04 / HAVE SOMETHING IN MIND?</p>
           <h2>
             Let's make
