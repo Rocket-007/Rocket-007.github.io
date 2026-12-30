@@ -32,14 +32,7 @@ export const projects = [
     videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/whereto'}]
   },
   {
-    id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,
-    description: 'A colourful 2D platform shooter and an early game project made while learning LÖVE2D and programming on a phone.',
-    role: 'Programming & design (art with Rampage)', tools: ['LÖVE2D', 'Lua'], cover: img('2d-Blobs_img.png'),
-    gallery: ['2dBlobs/2d-Blobs_mainMenu_screen.png','2dBlobs/2d-Blobs_singleplayerModes_screen.png','2dBlobs/2d-Blobs_characterSelect_screen.png','2dBlobs/2d-Blobs_survivalGame_screen.png','2dBlobs/2d-Blobs_credits_screen.png','2dBlobs/2d-Blobs_survivalDebug_screen_0.png','2dBlobs/2d-Blobs_DroidEditCode_screen.png'].map(img),
-    github: 'https://github.com/Rocket-007/2d-Blobs', links: [{label:'Download APK',url:'https://github.com/Rocket-007/2d-Blobs/releases/download/v1.0/2D_Blobs.apk'}]
-  },
-  {
-    id: 'ballsbeat', number: '06', title: 'BallsBeat', category: 'Game development', year: '2023', featured: false,
+    id: 'ballsbeat', number: '06', title: 'BallsBeat', category: 'Game development', year: '2022', featured: false,
     description: 'A game jam project made after roughly one month of learning the Godot engine.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('ballsbeat_img.png'),
     gallery: ['Ballsbeat/mainMenu.png','Ballsbeat/options.png','Ballsbeat/gameover.png'].map(img), videos: ['E72rzse0YwY'], github: 'https://github.com/Rocket-007/BALLSBEAT-first-game-jam-',
@@ -56,6 +49,13 @@ export const projects = [
     description: 'A multiplayer 2D platform shooter concept focused on competitive play.',
     role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('image_1.jpg'), gallery: [img('image_1.jpg')],
     links: [{label:'Project page',url:'https://rocket-007.github.io/BIO_page.html'}]
+  },
+  {
+    id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,
+    description: 'A colourful 2D platform shooter and an early game project made while learning LÖVE2D and programming on a phone.',
+    role: 'Programming & design (art with Rampage)', tools: ['LÖVE2D', 'Lua'], cover: img('2d-Blobs_img.png'),
+    gallery: ['2dBlobs/2d-Blobs_mainMenu_screen.png','2dBlobs/2d-Blobs_singleplayerModes_screen.png','2dBlobs/2d-Blobs_characterSelect_screen.png','2dBlobs/2d-Blobs_survivalGame_screen.png','2dBlobs/2d-Blobs_credits_screen.png','2dBlobs/2d-Blobs_survivalDebug_screen_0.png','2dBlobs/2d-Blobs_DroidEditCode_screen.png'].map(img),
+    github: 'https://github.com/Rocket-007/2d-Blobs', links: [{label:'Download APK',url:'https://github.com/Rocket-007/2d-Blobs/releases/download/v1.0/2D_Blobs.apk'}]
   },
   {
     id: 'blender-donut', number: '09', title: 'The Blender Donut', category: '3D & motion', year: '2024', featured: false,
