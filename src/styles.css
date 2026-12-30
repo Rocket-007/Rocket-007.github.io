@@ -1331,6 +1331,9 @@ p,
   letter-spacing: -0.035em;
 }
 
+
+
+
 /* Keep "Next project" pinned to the bottom of the modal */
 .modal-details {
   padding-bottom: 0; /* stops the bar shifting at the end of the scroll */
@@ -1361,4 +1364,38 @@ p,
     margin-top: 0;
     padding: 16px 18px;
   }
+}
+
+
+
+
+.story {
+  margin-top: 25px;
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+}
+
+.story summary { cursor: pointer; }
+
+.story p,
+.story figcaption {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #a5ac9b;
+}
+
+.story figure { margin: 20px 0 0; }
+
+.story img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #090b08;
+}
+
+.story a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

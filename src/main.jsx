@@ -19,9 +19,24 @@ import {
 import { SiGithub, SiItchdotio, SiYoutube, SiMailbox } from '@icons-pack/react-simple-icons';
 import { LinkedInIcon } from './components/LinkedInIcon';
 import { projects } from './data/projects';
+import { stories } from './data/stories';
 import './styles.css';
 
 const filters = ['All work', 'Web development', 'Software & apps', 'Game development', '3D & motion'];
+
+function withLinks(text) {
+  return text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+
+    return match ? (
+      <a key={i} href={match[2]} target="_blank" rel="noreferrer">
+        {match[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
+}
 
 function ProjectCard({ project, index, onOpen }) {
   return (
@@ -98,6 +113,8 @@ function ProjectModal({ project, onClose, onMove }) {
   }, [onClose, project]);
 
   if (!project) return null;
+
+  const story = stories[project.id];
 
   return (
     <motion.div
@@ -210,6 +227,26 @@ function ProjectModal({ project, onClose, onMove }) {
                 </div>
               </div>
             )}
+
+            {story && (
+              <details className="story" key={project.id}>
+                <summary className="eyebrow">Behind the build +</summary>
+                {story.paragraphs.map((text) => (
+                  <p key={text}>{withLinks(text)}</p>
+                ))}
+                {story.steps?.map((step) => (
+                  <figure key={step.image}>
+                    <img
+                      src={step.image}
+                      alt={step.caption || `${project.title} progress screenshot`}
+                      loading="lazy"
+                    />
+                    {step.caption && <figcaption>{step.caption}</figcaption>}
+                  </figure>
+                ))}
+              </details>
+            )}
+
           </div>
 
           <aside className="modal-details">
