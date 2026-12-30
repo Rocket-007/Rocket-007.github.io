@@ -514,8 +514,8 @@ function App() {
                 <a href="https://rocket-007.itch.io" target="_blank" rel="noreferrer">
                   <SiItchdotio size={16} /> itch.io <ArrowUpRight size={13} />
                 </a>
-                <a href="https://rocket-007.itch.io" target="_blank" rel="noreferrer">
-                  <LinkedInIcon size={16} /> itch.io <ArrowUpRight size={13} />
+                <a href="https://www.linkedin.com/in/charles-ngwu-bbaaab292" target="_blank" rel="noreferrer">
+                  <LinkedInIcon size={16} /> LinkedIn <ArrowUpRight size={13} />
                 </a>
                 <a href="mailto:obinnangwu3@gmail.com">
                   <Mail size={16} /> Email <ArrowUpRight size={13} />
