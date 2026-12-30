@@ -1,0 +1,26 @@
+/* ---------- Sections fade in on scroll ---------- */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-heading, .about-grid, .experience-list article {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from { opacity: 0; translate: 0 30px; }
+}
+
+/* ---------- Small fixes ---------- */
+.experience-section .accent-dot { color: var(--lime); }
+
+.project-summary, .about-body p, .experience-list article div > p { font-size: 13px; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: flex; gap: 14px; font-size: 11px; }
+  .brand > span:last-child { display: none; }
+}
+
+.brand-logo { width: 30px; }

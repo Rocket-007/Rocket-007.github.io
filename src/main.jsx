@@ -22,6 +22,8 @@ import { LinkedInIcon } from './components/LinkedInIcon';
 import { projects } from './data/projects';
 import { stories } from './data/stories';
 import './styles.css';
+import './alive.css';
+import RocketArt, { RocketLogo } from './RocketArt';
 
 const filters = ['All work', 'Web development', 'Software & apps', 'Game development', '3D & motion'];
 
@@ -349,9 +351,7 @@ function App() {
 
       <header className="topbar">
         <a className="brand" href="#home">
-          <span className="brand-mark">
-            R<span>.</span>
-          </span>
+        <RocketLogo className="brand-logo" />
           <span>
             ROCKET<span className="brand-muted"> / PORTFOLIO</span>
           </span>
@@ -398,22 +398,7 @@ function App() {
             </div>
           </div>
 
-          <div
-            className="hero-art"
-            aria-label="Decorative abstract 3D-inspired graphic"
-          >
-            <div className="art-orbit orbit-a" />
-            <div className="art-orbit orbit-b" />
-            <div className="art-cross">✳</div>
-            <div className="art-core">
-              <span>R</span>
-            </div>
-            <div className="art-caption">
-              <span>IDEAS → INTERACTION</span>
-              <span>EST. ALWAYS CURIOUS</span>
-            </div>
-            <div className="art-coordinate">06° / 12° / ∞</div>
-          </div>
+          <RocketArt />
 
           <div className="hero-bottom">
             <span>SCROLL TO EXPLORE</span>
@@ -549,6 +534,9 @@ function App() {
                 'GDScript',
                 'JavaScript',
                 'HTML / CSS',
+                'React',
+                'PHP',
+                'MySQL',
                 'Lua',
                 'Python',
                 'Blender',
@@ -644,7 +632,7 @@ function App() {
           <div className="contact-foot">
             <span>CHARLES NGWU · CREATIVE DEVELOPER</span>
             <span>
-              BUILT WITH CURIOSITY <span className="accent-dot">✳</span>
+              BUILT WITH CURIOSITY <span className="accent-dot"></span>
             </span>
           </div>
         </section>
