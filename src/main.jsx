@@ -471,23 +471,20 @@ function App() {
                 Curious by <span className="muted-heading">default.</span>
               </h2>
             </div>
-            <span className="about-stamp">
-              DESIGN-MINDED
-              <br />
-              CODE-DRIVEN
-            </span>
+            
+            
           </div>
 
           <div className="about-grid">
             <p className="about-lead">
-              I enjoy building things that sit at the intersection of logic and
+              I enjoy building things that sit at the intersection of utility and
               creativity.
             </p>
 
             <div className="about-body">
               <p>
                 My work moves between game development, software and 3D
-                experiments. I enjoy the whole process: figuring out how
+                experiments. I enjoy the whole process; figuring out how
                 something should work, making it feel right, and learning
                 whatever is needed along the way.
               </p>
@@ -633,7 +630,7 @@ function App() {
           <div className="contact-foot">
             <span>CHARLES NGWU · CREATIVE DEVELOPER</span>
             <span>
-              BUILT WITH CURIOSITY <span className="accent-dot"></span>
+             
             </span>
           </div>
         </section>

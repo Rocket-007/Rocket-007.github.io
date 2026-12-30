@@ -171,8 +171,7 @@ export default function RocketArt() {
       <Saturn />
 
       <div className="art-caption">
-        <span>IDEAS → INTERACTION</span>
-        <span>EST. ALWAYS CURIOUS</span>
+      
       </div>
     </div>
   );

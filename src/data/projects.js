@@ -3,6 +3,18 @@ const img = (path) => `${import.meta.env.BASE_URL}images/${path}`
 // Add new work here. The cards and project viewer are generated from this list.
 export const projects = [
   {
+    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software & apps', year: '2023', featured: false,
+    description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
+    role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
+    gallery: ['SomethingChat/register.png','SomethingChat/login.png','SomethingChat/public_chat.png','SomethingChat/public_chat_2.png','SomethingChat/rooms.png','SomethingChat/rooms_braintrust.png'].map(img),
+    videos: ['4GK0-CyN26I', '-M2kGyBO2YI'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/somethingchat'}], github: 'https://github.com/Rocket-007/SomethingChat'
+  },
+  {
+    id: 'python', number: '12', title: 'Python Experiments', category: 'Software & apps', year: '—', featured: false,
+    description: 'A collection of small scripts and first-year college programming exercises.',
+    role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'), gallery: [img('dummy_thumbnail_python_img.png')]
+  },
+  {
     id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: false,
     description: 'A side-scrolling endless runner created for the Maliyo Game Jam, where it earned a first-place finish.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('AfroFloorRunner_img.png'),
@@ -16,13 +28,6 @@ export const projects = [
     role: 'Game design & development', tools: ['Godot', 'GDScript'], cover: img('crossbot_img.png'),
     gallery: ['CrossBot/crossbot_mainMenu_screen.png','CrossBot/crossbot_levelSelect_screen.png','CrossBot/crossbot_game_screen.png','CrossBot/crossbot_game_levelComplete_screen.png','CrossBot/1.png','CrossBot/2.png'].map(img),
     videos: ['BuEh-Dv1lKU', 'SSEEDVf5458'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/word-bot'}], github: 'https://github.com/Rocket-007/Crossword-Game-Project---Godot'
-  },
-  {
-    id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software & apps', year: '2023', featured: false,
-    description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
-    role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
-    gallery: ['SomethingChat/register.png','SomethingChat/login.png','SomethingChat/public_chat.png','SomethingChat/public_chat_2.png','SomethingChat/rooms.png','SomethingChat/rooms_braintrust.png'].map(img),
-    videos: ['4GK0-CyN26I', '-M2kGyBO2YI'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/somethingchat'}], github: 'https://github.com/Rocket-007/SomethingChat'
   },
   {
     id: 'where-to', number: '04', title: 'Where To?', category: 'Game development', year: '2020', featured: false,
@@ -76,11 +81,6 @@ export const projects = [
     role: '3D modelling & animation', tools: ['Blender'], cover: img('YappiProjects/Art Easel Yappi.gif'),
     gallery: ['YappiProjects/Art Easel Yappi.gif','YappiProjects/Gnome.gif','YappiProjects/Plant Pot Yappi.gif','YappiProjects/Sky Walk Cycle.gif','YappiProjects/Art Easel Yappi.png','YappiProjects/Gnome.png'].map(img),
     videos: ['2oAG8zTst6A','Oqf9e1d2TeY','hGScMlX66kI','0xd21RmUu1s']
-  },
-  {
-    id: 'python', number: '12', title: 'Python Experiments', category: 'Software & apps', year: '—', featured: false,
-    description: 'A collection of small scripts and first-year college programming exercises.',
-    role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'), gallery: [img('dummy_thumbnail_python_img.png')]
   },
   {
     id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '—', featured: false,
