@@ -1399,3 +1399,13 @@ p,
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+
+.story-arrow {
+  color: var(--lime);
+  transition: transform .2s;
+}
+
+.story[open] .story-arrow {
+  transform: rotate(180deg);
+}

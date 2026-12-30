@@ -15,6 +15,7 @@ import {
   Code2,
   Sparkles,
   Gamepad2,
+  ChevronDown,
 } from 'lucide-react';
 import { SiGithub, SiItchdotio, SiYoutube, SiMailbox } from '@icons-pack/react-simple-icons';
 import { LinkedInIcon } from './components/LinkedInIcon';
@@ -230,7 +231,9 @@ function ProjectModal({ project, onClose, onMove }) {
 
             {story && (
               <details className="story" key={project.id}>
-                <summary className="eyebrow">Behind the build +</summary>
+                <summary className="eyebrow">
+                  Behind the build <ChevronDown className="story-arrow" size={14} />
+                </summary>
                 {story.paragraphs.map((text) => (
                   <p key={text}>{withLinks(text)}</p>
                 ))}
