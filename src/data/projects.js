@@ -87,7 +87,7 @@ export const projects = [
     videos: ['2oAG8zTst6A','Oqf9e1d2TeY','hGScMlX66kI','0xd21RmUu1s']
   },
   {
-    id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '—', featured: false,
+    id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '2021', featured: false,
     description: 'Missile War, my first Pygame mini game, and Squary, a touch-controlled chase game, both made on a phone.',
     role: 'Game development', tools: ['Python', 'Pygame'], cover: img('dummy_thumbnail_pygame_img_xl.png'),
     gallery: ['Pygame/missleWar2.png','Pygame/missleWar.png','Pygame/Squary.png'].map(img),

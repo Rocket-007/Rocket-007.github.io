@@ -1409,3 +1409,38 @@ p,
 .story[open] .story-arrow {
   transform: rotate(180deg);
 }
+
+.toolbox { margin-top: 56px; }
+.toolbox-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.toolbox-group {
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--lime);
+}
+.toolbox-group h3 {
+  margin: 0 0 16px;
+  font: 12px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--lime);
+}
+.toolbox-group ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.toolbox-group li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 13px;
+  transition: border-color .2s, transform .2s;
+}
+.toolbox-group li:hover { border-color: var(--lime); transform: translateY(-2px); }
+@media (max-width: 900px) { .toolbox-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .toolbox-grid { grid-template-columns: 1fr; } }

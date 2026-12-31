@@ -17,7 +17,11 @@ import {
   Gamepad2,
   ChevronDown,
 } from 'lucide-react';
-import { SiGithub, SiItchdotio, SiYoutube, SiMailbox } from '@icons-pack/react-simple-icons';
+import {
+  SiGithub, SiItchdotio, SiYoutube, SiGodotengine, SiLua, SiOpengl, SiJavascript, SiTypescript,
+  SiReact, SiHtml5, SiCss, SiNodedotjs, SiAndroid, SiKotlin, SiOpenjdk, SiPhp, SiPython, SiMysql,
+  SiSqlite, SiFirebase, SiGit, SiGithubactions, SiDocker, SiBlender, SiFigma,
+} from '@icons-pack/react-simple-icons';
 import { LinkedInIcon } from './components/LinkedInIcon';
 import { projects } from './data/projects';
 import { stories } from './data/stories';
@@ -26,6 +30,60 @@ import './alive.css';
 import RocketArt, { RocketLogo } from './RocketArt';
 
 const filters = ['All work', 'Web development', 'Software & apps', 'Game development', '3D & motion'];
+
+const toolbox = [
+  { name: 'Games', tools: [
+    ['Godot', SiGodotengine, '#5fa8dd'], ['GDScript', SiGodotengine, '#5fa8dd'],
+    ['LÖVE2D', Gamepad2, '#ea6ea6'], ['Lua', SiLua, '#7f8cff'], ['GLSL', SiOpengl, '#7fb4d6'],
+  ] },
+  { name: 'Web', tools: [
+    ['JavaScript', SiJavascript, '#f7df1e'], ['TypeScript', SiTypescript, '#4e9bea'], ['React', SiReact, '#61dafb'],
+    ['HTML', SiHtml5, '#f06a3f'], ['CSS', SiCss, '#a77bdc'], ['Node.js', SiNodedotjs, '#7cc36e'],
+  ] },
+  { name: 'Mobile', tools: [
+    ['React Native', SiReact, '#61dafb'], ['Android', SiAndroid, '#3ddc84'],
+    ['Kotlin', SiKotlin, '#a97bff'], ['Java', SiOpenjdk, '#f0a35e'],
+  ] },
+  { name: 'Backend & data', tools: [
+    ['PHP', SiPhp, '#9ea4e0'], ['Python', SiPython, '#ffd45e'], ['REST APIs', Code2, '#c5f36b'],
+    ['MySQL', SiMysql, '#6fb1cf'], ['SQLite', SiSqlite, '#7cc4ee'], ['Firebase', SiFirebase, '#ffb02e'],
+  ] },
+  { name: 'Workflow', tools: [
+    ['Git', SiGit, '#f2735a'], ['GitHub', SiGithub, '#e9eae3'],
+    ['GitHub Actions', SiGithubactions, '#5ea0ff'], ['Docker', SiDocker, '#4bb4f0'],
+  ] },
+  { name: 'Design & 3D', tools: [
+    ['Blender', SiBlender, '#f5922f'], ['Figma', SiFigma, '#f57c5c'],
+  ] },
+];
+
+const experience = [
+  {
+    date: 'JUL 2026 — PRESENT', title: 'Game Development Instructor', company: 'SKYBIL', type: 'TEACHING',
+    summary: 'Mentor beginners learning Godot: explain debugging techniques, help with project architecture and review their code.',
+    tags: ['Godot', 'GDScript', 'Mentoring', 'Code review'],
+  },
+  {
+    date: 'SEP 2025 — PRESENT', title: 'Data Processing Officer / NELFUND Desk Officer', company: 'Institute of Management and Technology · Enugu', type: 'PROFESSIONAL',
+    summary: 'Keep soft and hard copy records and prepare reports on student fee payments and disbursements to individual accounts. Support NELFUND (Nigerian Education Loan Fund) applications and verification, and troubleshoot registration, payment and system issues.',
+    tags: ['Records & reporting', 'Fee disbursement', 'Data validation', 'Troubleshooting'],
+  },
+  {
+    date: 'AUG 2024 — AUG 2025', title: 'Sales Representative & Internet Installation Technician', company: 'FiberOne Broadband · Port Harcourt', type: 'PROFESSIONAL',
+    summary: 'Worked across customer relationships, sales and practical internet installation support in the telecommunications sector.',
+    tags: ['Customer relations', 'Technical support', 'Sales'],
+  },
+  {
+    date: 'JAN 2022 — MAY 2024', title: 'Freelance Web & Software Developer', company: 'Self-employed', type: 'FREELANCE',
+    summary: 'Built web applications, e-commerce platforms and real-time systems with React, TypeScript, PHP and MySQL, mobile apps with React Native and native Android, and games in Godot.',
+    tags: ['React', 'TypeScript', 'PHP', 'MySQL', 'React Native', 'Java / Kotlin'],
+  },
+  {
+    date: 'FEB 2018 — MAY 2019', title: 'Computer Center Assistant', company: 'Ben Supreme · Kwali, Abuja', type: 'EARLY CAREER',
+    summary: 'Helped users troubleshoot computer and software issues, maintained lab equipment and provided basic IT support.',
+    tags: ['IT support', 'Troubleshooting'],
+  },
+];
 
 function withLinks(text) {
   return text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
@@ -502,7 +560,7 @@ function App() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <SiGithub size={16} /> Github <ArrowUpRight size={13} />
+                  <SiGithub size={16} /> GitHub <ArrowUpRight size={13} />
                 </a>
                 <a
                   href="https://www.youtube.com/@rocket007"
@@ -525,31 +583,21 @@ function App() {
             </div>
           </div>
 
-          <div className="skills-strip">
+          <div className="toolbox">
             <span className="eyebrow">CURRENT TOOLBOX</span>
-            <div>
-              {[
-                'Godot',
-                'GDScript',
-                'JavaScript',
-                'HTML / CSS',
-                'React & React Native',
-                'JavaScript & TypeScript',
-                'Java & Kotlin',
-                'Lua',
-                'Python',
-                'Blender',
-                'Firebase',
-                'Android',
-                'Node.js',
-                'REST APIs',
-                'SQLite',
-                'Git & GitHub',
-                'Actions',
-                'Docker',
-                'Figma',
-              ].map((skill) => (
-                <span key={skill}>{skill}</span>
+            <div className="toolbox-grid">
+              {toolbox.map((group) => (
+                <div className="toolbox-group" key={group.name}>
+                  <h3>{group.name}</h3>
+                  <ul>
+                    {group.tools.map(([name, Icon, color]) => (
+                      <li key={name}>
+                        <Icon size={18} color={color} aria-hidden="true" />
+                        {name}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
             </div>
           </div>
@@ -566,105 +614,22 @@ function App() {
           </div>
 
           <div className="experience-list">
-          <article>
-              <span className="experience-date">JUL 2026 — PRESENT</span>
-              <div>
-                <h3>Game Development Instructor</h3>
-                <p className="experience-company">
-                  SKYBIL · Enugu
-                </p>
-                <p>
-                  Working across customer relationships, sales and practical
-                  internet installation support in the telecommunications
-                  sector.
-                </p>
-                <div className="tag-row">
-                  <span className="tag">Customer relations</span>
-                  <span className="tag">Technical support</span>
-                  <span className="tag">Sales</span>
+            {experience.map((job) => (
+              <article key={job.title}>
+                <span className="experience-date">{job.date}</span>
+                <div>
+                  <h3>{job.title}</h3>
+                  <p className="experience-company">{job.company}</p>
+                  <p>{job.summary}</p>
+                  <div className="tag-row">
+                    {job.tags.map((tag) => (
+                      <span className="tag" key={tag}>{tag}</span>
+                    ))}
+                  </div>
                 </div>
-              </div>
-              <span className="experience-type">PROFESSIONAL</span>
-            </article>
-
-            <article>
-              <span className="experience-date">SEP 2025 — PRESENT</span>
-              <div>
-                <h3>Data Processing Officer / NELFUND Desk Officer, IMT</h3>
-                <p className="experience-company">
-                  FiberOne Broadband · Port Harcourt
-                </p>
-                <p>
-                  Working across customer relationships, sales and practical
-                  internet installation support in the telecommunications
-                  sector.
-                </p>
-                <div className="tag-row">
-                  <span className="tag">Customer relations</span>
-                  <span className="tag">Technical support</span>
-                  <span className="tag">Sales</span>
-                </div>
-              </div>
-              <span className="experience-type">PROFESSIONAL</span>
-            </article>
-
-            <article>
-              <span className="experience-date">AUG 2024 — PRESENT</span>
-              <div>
-                <h3>Sales Representative &amp; Internet Installation Technician</h3>
-                <p className="experience-company">
-                  FiberOne Broadband · Port Harcourt
-                </p>
-                <p>
-                  Working across customer relationships, sales and practical
-                  internet installation support in the telecommunications
-                  sector.
-                </p>
-                <div className="tag-row">
-                  <span className="tag">Customer relations</span>
-                  <span className="tag">Technical support</span>
-                  <span className="tag">Sales</span>
-                </div>
-              </div>
-              <span className="experience-type">PROFESSIONAL</span>
-            </article>
-
-            <article>
-              <span className="experience-date">JAN 2022 — AUG 2023</span>
-              <div>
-                <h3>Freelance Web &amp; Software Developer</h3>
-                <p className="experience-company">Self-employed</p>
-                <p>
-                  Developed web applications, e-commerce experiences and
-                  real-time systems, alongside 2D games built with the Godot
-                  engine.
-                </p>
-                <div className="tag-row">
-                  <span className="tag">PHP</span>
-                  <span className="tag">JavaScript</span>
-                  <span className="tag">MySQL</span>
-                  <span className="tag">Godot</span>
-                </div>
-              </div>
-              <span className="experience-type">FREELANCE</span>
-            </article>
-
-            <article>
-              <span className="experience-date">FEB 2018 — MAY 2019</span>
-              <div>
-                <h3>Computer Center Assistant</h3>
-                <p className="experience-company">Ben Supreme · Kwali, Abuja</p>
-                <p>
-                  Helped users troubleshoot computer and software issues,
-                  maintained lab equipment and provided basic IT support.
-                </p>
-                <div className="tag-row">
-                  <span className="tag">IT support</span>
-                  <span className="tag">Troubleshooting</span>
-                </div>
-              </div>
-              <span className="experience-type">EARLY CAREER</span>
-            </article>
+                <span className="experience-type">{job.type}</span>
+              </article>
+            ))}
           </div>
         </section>
 

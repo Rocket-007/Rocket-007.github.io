@@ -44,6 +44,60 @@ export const stories = {
     ],
   },
   
+  pygame: {
+    paragraphs: [
+      'Pygame is a Python library for 2D games. I learned it on my phone with the Pydroid 3 app, and knowing LÖVE2D and Lua already helped me progress faster.',
+      'Missile War was my first Pygame mini game: I followed a short blog tutorial, then added shooting and engine fire. It took 3 days, including drawing the assets.',
+      'Squary took under 5 hours. To the tutorial I added touch and mouse movement, plus an enemy class so I could add enemies with different speeds and behaviour.',
+    ],
+    steps: [
+      { image: img('Pygame/missleWar2.png'), caption: 'Missile War: a sky full of missiles.' },
+      { image: img('Pygame/missleWar.png'), caption: 'Missile War: the ship, the score and incoming missiles.' },
+      { image: img('Pygame/Squary.png'), caption: 'Squary: the blue square running from the red ones.' },
+    ],
+  },
+
+  python: {
+    paragraphs: [
+      'I started using Python properly in the second semester of my first year at university, in early 2021.',
+      'These are small class exercises and scripts from that period.',
+    ],
+    steps: [
+      { image: img('Python/MyGPAcalculator.png'), caption: 'A GPA calculator.' },
+      { image: img('Python/guessgame.png'), caption: 'A number guessing game.' },
+      { image: img('Python/loginprob.png'), caption: 'A login exercise.' },
+    ],
+  },
+
+  'love2d-prototypes': {
+    paragraphs: [
+      'Some of my first LÖVE2D prototypes and small experiments, written on my phone. Several fed into 2D Blobs.',
+    ],
+    steps: [
+      { image: img('Love2D/mainj.png'), caption: 'Moving a cube with joysticks from the gooi library and printing the inputs.' },
+      { image: img('Love2D/mainpt.png'), caption: 'Prototyping gun rotation for 2D Blobs.' },
+      { image: img('Love2D/mainbars.png'), caption: 'Trying out gooi sliders.' },
+      { image: img('Love2D/maingamee.png'), caption: 'A very early version of 2D Blobs.' },
+      { image: img('Love2D/mainvers.png'), caption: 'A later 2D Blobs version, still full of on-screen debugging.' },
+      { image: img('Love2D/mainpt3.png'), caption: 'Following a tutorial on tile-set maps.' },
+      { image: img('Love2D/mainpt4.png'), caption: 'My prototype for map creation and movement.' },
+      { image: img('Love2D/mainloveblast.png'), caption: 'Love blast: not entirely my own work, but worth showing.' },
+      { image: img('Love2D/eyeball.png'), caption: 'One of the first tutorials I followed.' },
+      { image: img('Love2D/Explosion.png'), caption: 'LÖVE2D\'s particle system: tap to move the explosion.' },
+      { image: img('Love2D/particledfire.png'), caption: 'Particle fire that follows taps. A LÖVE2D update turned the flame white.' },
+    ],
+  },
+
+  'react-todo-app': {
+    paragraphs: [
+      'A small task app built with React: add tasks, mark them done, delete them, and filter by all, open or completed. It is deployed on Netlify.',
+    ],
+    steps: [
+      { image: img('ReactTodoApp/react-todo-app open.png'), caption: 'The open tasks view.' },
+      { image: img('ReactTodoApp/react-todo-app completed.png'), caption: 'The completed tasks view.' },
+    ],
+  },
+
   'where-to': {
     paragraphs: [
       'A temple runner built on my phone, using the classic [MODE-7](https://en.wikipedia.org/wiki/Mode_7) perspective trick. It introduced me to shaders and GLSL, with help from libraries shared on the [LÖVE forum](https://love2d.org/forums/viewforum.php?f=5).',
@@ -52,9 +106,9 @@ export const stories = {
     ],
     steps: [
       { image: img('WhereTo/whereTo_devlogImages 13.png'), caption: 'Early bug fixing.' },
-      { image: img('WhereTo/whereTo_devlogImages 12.png') },
+      { image: img('WhereTo/whereTo_devlogImages 12.png'), caption: 'Setting up the MODE-7 code on my phone.' },
       { image: img('WhereTo/whereTo_devlogImages 11.png'), caption: "Cleaning up Rampage's assets." },
-      { image: img('WhereTo/whereTo_devlogImages 10.png') },
+      { image: img('WhereTo/whereTo_devlogImages 10.png'), caption: 'Organising the obstacle sprites on the phone.' },
       { image: img('WhereTo/whereTo_devlogImages 7.png'), caption: 'Building the in-game shop.' },
       { image: img('WhereTo/whereTo_devlogImages 6.png'), caption: 'Adding more characters.' },
       { image: img('WhereTo/whereTo_devlogImages 4n5.png'), caption: 'A frustrating bug, traced to a misspelt word in an old library.' },
@@ -71,11 +125,11 @@ export const stories = {
       'The game brings together smaller tools I made first, including a [crossword layout generator](https://github.com/Rocket-007/Crossword-Layout-Generator-in-GDScript-better-verson-) and a system for [drawing lines through points](https://github.com/Rocket-007/Click-and-draw-line-through-many-points---GODOT).',
     ],
     steps: [
-      { image: img('CrossBot/Screenshot 2022-10-28 12.15.58 AM.png') },
-      { image: img('CrossBot/Screenshot 2022-10-31 5.18.34 PM.png') },
-      { image: img('CrossBot/3.png') },
-      { image: img('CrossBot/4.png') },
-      { image: img('CrossBot/5.png') },
+      { image: img('CrossBot/Screenshot 2022-10-28 12.15.58 AM.png'), caption: 'An early prototype: the letter wheel and crossword grid, with debug values on screen.' },
+      { image: img('CrossBot/Screenshot 2022-10-31 5.18.34 PM.png'), caption: 'Adding letter tiles and the first artwork.' },
+      { image: img('CrossBot/3.png'), caption: 'The level-cleared screen, running from the Godot editor.' },
+      { image: img('CrossBot/4.png'), caption: 'Testing the line drawn between letters.' },
+      { image: img('CrossBot/5.png'), caption: 'Building the main menu.' },
     ],
   },
 
