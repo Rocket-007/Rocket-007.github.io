@@ -14,6 +14,20 @@ export const stories = {
     ],
   },
 
+  'we-draw': {
+    paragraphs: [
+      'My second project, built over about a month after 2D Blobs. I used LÖVE2D networking and the sock library so several devices could draw on the same canvas.',
+      'Each stroke is stored as a list of coordinates, sent to the server and passed on to every client, which redraws it. I drew the assets on my phone, with colour palettes from online sources.',
+      'I later lost most of my files, including the server file. The client code survives.',
+    ],
+    steps: [
+      { image: img('WeDraw/WeDraw_img1.jpg'), caption: 'An early version, using an inefficient dot drawing method.' },
+      { image: img('WeDraw/WeDraw_img3.png'), caption: 'Setting up local networking with the sock library.' },
+      { image: img('WeDraw/dummyDrawing9.png'), caption: 'Printing stroke values on screen to debug on mobile.' },
+      { image: img('WeDraw/WeDraw_img8.png'), caption: 'Prototyping pinch zoom and pan by hand.' },
+    ],
+  },
+  
   'where-to': {
     paragraphs: [
       'A temple runner built on [my phone](https://rocket-007.github.io/myPhoneSpec), using the classic [MODE-7](https://en.wikipedia.org/wiki/Mode_7) perspective trick. It introduced me to shaders and GLSL, with help from libraries shared on the [LÖVE forum](https://love2d.org/forums/viewforum.php?f=5).',

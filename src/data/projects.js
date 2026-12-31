@@ -44,10 +44,11 @@ export const projects = [
     links: [{label:'Game jam',url:'https://itch.io/jam/gameup-africa-jam-2022'}, {label:'Play / download',url:'https://rocket-007.itch.io/ballsbeat-first-jam-2022-godot'}]
   },
   {
-    id: 'we-draw', number: '07', title: 'WeDraw', category: 'Game development', year: '—', featured: false,
-    description: 'A multiplayer drawing project built as an experiment in shared creative play.',
-    role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('image_1.jpg'), gallery: [img('image_1.jpg')],
-    links: [{label:'Project page',url:'https://rocket-007.github.io/WeDraw_page.html'}]
+    id: 'we-draw', number: '07', title: 'WeDraw', category: 'Game development', year: '2020', featured: false,
+    description: 'A local multiplayer drawing app where two or more devices share one canvas in real time.',
+    role: 'Programming & art', tools: ['LÖVE2D', 'Lua'], cover: img('WeDraw/cover.png'),
+    gallery: ['WeDraw/dummyDrawing14.png','WeDraw/dummyDrawing16.png','WeDraw/dummyDrawing9.png','WeDraw/dummyDrawing12.png','WeDraw/dummyDrawing3.png','WeDraw/dummyDrawing13.png','WeDraw/dummyDrawing19.png','WeDraw/dummyDrawing23.png','WeDraw/WeDraw_img8.png'].map(img),
+    github: 'https://github.com/Rocket-007/WeDraw'
   },
   {
     id: 'bio', number: '08', title: 'BIO — Battle It Out', category: 'Game development', year: '—', featured: false,
