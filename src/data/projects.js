@@ -88,10 +88,11 @@ export const projects = [
   },
   {
     id: 'pygame', number: '13', title: 'Pygame Projects', category: 'Game development', year: '—', featured: false,
-    description: 'Small games and experiments created while exploring game development with Python.',
-    role: 'Game development', tools: ['Python', 'Pygame'], cover: img('dummy_thumbnail_pygame_img_xl.png'), gallery: [img('dummy_thumbnail_pygame_img_xl.png'), img('dummy_thumbnail_pygame_img_sm.png')]
-  }
-  ,
+    description: 'Missile War, my first Pygame mini game, and Squary, a touch-controlled chase game, both made on a phone.',
+    role: 'Game development', tools: ['Python', 'Pygame'], cover: img('dummy_thumbnail_pygame_img_xl.png'),
+    gallery: ['Pygame/missleWar2.png','Pygame/missleWar.png','Pygame/Squary.png'].map(img),
+    github: 'https://github.com/Rocket-007/PyGAME'
+  },
   {
     id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
     description: 'Responsive and functional Todo app built with React-JS.',
