@@ -3,6 +3,12 @@ const img = (path) => `${import.meta.env.BASE_URL}images/${path}`
 // Add new work here. The cards and project viewer are generated from this list.
 export const projects = [
   {
+    id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
+    description: 'Responsive and functional Todo app built with React-JS.',
+    role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('react-todo-app.gif'), gallery: [img('react-todo-app.gif'), img('react-todo-app.png'), img('ReactTodoApp/react-todo-app open.png'), img('ReactTodoApp/react-todo-app completed.png')],
+    github: 'https://github.com/Rocket-007/todo-app', links: [{label:'Live site',url:'https://todo-app-rocket007.netlify.app'}]
+  },
+  {
     id: 'somethingchat', number: '03', title: 'SomethingChat', category: 'Software & apps', year: '2023', featured: false,
     description: 'A lightweight chat application built with Godot and Firebase REST APIs, including rooms and public conversations.',
     role: 'App development', tools: ['Godot', 'GDScript', 'Firebase REST API'], cover: img('somethingChat_img.png'),
@@ -17,7 +23,7 @@ export const projects = [
     github: 'https://github.com/Rocket-007/First-year-College-Class-Projects-2021-', links: [{label:'More Python scripts',url:'https://github.com/Rocket-007/Random-Python'}]
   },
   {
-    id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: false,
+    id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: true,
     description: 'A side-scrolling endless runner created for the Maliyo Game Jam, where it earned a first-place finish.',
     role: 'Game development', tools: ['Godot', 'GDScript'], cover: img('AfroFloorRunner_img.png'),
     gallery: [img('AfroFloorRunner/game.png'), img('AfroFloorRunner/mainMenu.png'), img('AfroFloorRunner/gameOver.png')],
@@ -100,10 +106,4 @@ export const projects = [
     gallery: ['Love2D/maingamee.png','Love2D/mainvers.png','Love2D/mainpt3.png','Love2D/mainpt4.png','Love2D/mainpt.png','Love2D/mainj.png','Love2D/mainbars.png','Love2D/Explosion.png','Love2D/particledfire.png','Love2D/mainloveblast.png','Love2D/eyeball.png'].map(img),
     github: 'https://github.com/Rocket-007/Love2D-Prototypes-and-Code'
   },
-  {
-    id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
-    description: 'Responsive and functional Todo app built with React-JS.',
-    role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('react-todo-app.gif'), gallery: [img('react-todo-app.gif'), img('react-todo-app.png'), img('ReactTodoApp/react-todo-app open.png'), img('ReactTodoApp/react-todo-app completed.png')],
-    github: 'https://github.com/Rocket-007/todo-app', links: [{label:'Live site',url:'https://todo-app-rocket007.netlify.app'}]
-  }
 ]

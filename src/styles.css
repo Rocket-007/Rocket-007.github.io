@@ -1444,3 +1444,10 @@ p,
 .toolbox-group li:hover { border-color: var(--lime); transform: translateY(-2px); }
 @media (max-width: 900px) { .toolbox-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .toolbox-grid { grid-template-columns: 1fr; } }
+
+
+.featured-grid .project-card { display: flex; flex-direction: column; justify-content: flex-start; }
+.featured-grid .project-image-wrap { height: 320px; }
+@media (max-width: 640px) {
+  .featured-grid .project-image-wrap { height: 245px; }
+}

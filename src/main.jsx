@@ -69,8 +69,8 @@ const experience = [
     tags: ['Records & reporting', 'Fee disbursement', 'Data validation', 'Troubleshooting'],
   },
   {
-    date: 'AUG 2024 — AUG 2025', title: 'Sales Representative & Internet Installation Technician', company: 'FiberOne Broadband · Port Harcourt', type: 'PROFESSIONAL',
-    summary: 'Worked across customer relationships, sales and practical internet installation support in the telecommunications sector.',
+    date: 'AUG 2024 — AUG 2025', title: 'Marketer & Internet Installation Technician', company: 'FiberOne Broadband · Port Harcourt', type: 'PROFESSIONAL',
+    summary: 'Worked across customer relationships, telecommunications sales, and practical internet installation support, helping deliver reliable broadband services to customers.',
     tags: ['Customer relations', 'Technical support', 'Sales'],
   },
   {
