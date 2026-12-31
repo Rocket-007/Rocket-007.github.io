@@ -94,6 +94,13 @@ export const projects = [
     github: 'https://github.com/Rocket-007/PyGAME'
   },
   {
+    id: 'love2d-prototypes', number: '15', title: 'LÖVE2D Prototypes', category: 'Game development', year: '2020', featured: false,
+    description: 'Early experiments with joysticks, sliders, tile maps and particle effects, including first versions of 2D Blobs.',
+    role: 'Programming practice', tools: ['LÖVE2D', 'Lua'], cover: img('Love2D/cover.png'),
+    gallery: ['Love2D/maingamee.png','Love2D/mainvers.png','Love2D/mainpt3.png','Love2D/mainpt4.png','Love2D/mainpt.png','Love2D/mainj.png','Love2D/mainbars.png','Love2D/Explosion.png','Love2D/particledfire.png','Love2D/mainloveblast.png','Love2D/eyeball.png'].map(img),
+    github: 'https://github.com/Rocket-007/Love2D-Prototypes-and-Code'
+  },
+  {
     id: 'react-todo-app', number: '14', title: 'React Todo App', category: 'Web development', year: '2026', featured: true,
     description: 'Responsive and functional Todo app built with React-JS.',
     role: 'Web development', tools: ['React', 'HTML', 'Javascript', 'CSS'], cover: img('react-todo-app.gif'), gallery: [img('react-todo-app.gif'), img('react-todo-app.png'), img('ReactTodoApp/react-todo-app open.png'), img('ReactTodoApp/react-todo-app completed.png')],
