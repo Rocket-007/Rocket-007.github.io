@@ -46,7 +46,7 @@ export const stories = {
   
   'where-to': {
     paragraphs: [
-      'A temple runner built on [my phone](https://rocket-007.github.io/myPhoneSpec), using the classic [MODE-7](https://en.wikipedia.org/wiki/Mode_7) perspective trick. It introduced me to shaders and GLSL, with help from libraries shared on the [LÖVE forum](https://love2d.org/forums/viewforum.php?f=5).',
+      'A temple runner built on my phone, using the classic [MODE-7](https://en.wikipedia.org/wiki/Mode_7) perspective trick. It introduced me to shaders and GLSL, with help from libraries shared on the [LÖVE forum](https://love2d.org/forums/viewforum.php?f=5).',
       'It has saved progress and records, an in-game shop, character selection and a reward for completing the game. I also kept a local leaderboard in Python.',
       'Rampage drew the obstacles. The characters are online assets that I adjusted.',
     ],
@@ -60,6 +60,8 @@ export const stories = {
       { image: img('WhereTo/whereTo_devlogImages 4n5.png'), caption: 'A frustrating bug, traced to a misspelt word in an old library.' },
       { image: img('WhereTo/whereTo_devlogImages 3.png'), caption: 'More progress.' },
       { image: img('WhereTo/whereTo_devlogImages 1.png'), caption: 'The leaderboard.' },
+      { image: img('WhereTo/whereto_img2.png'), caption: 'Testing the MODE-7 effect.' },
+      { image: img('WhereTo/whereto_img22.png'), caption: 'Fixing a rotation bug in the Android manifest.' },
     ],
   },
 
