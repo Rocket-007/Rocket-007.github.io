@@ -51,10 +51,11 @@ export const projects = [
     github: 'https://github.com/Rocket-007/WeDraw'
   },
   {
-    id: 'bio', number: '08', title: 'BIO — Battle It Out', category: 'Game development', year: '—', featured: false,
-    description: 'A multiplayer 2D platform shooter concept focused on competitive play.',
-    role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('image_1.jpg'), gallery: [img('image_1.jpg')],
-    links: [{label:'Project page',url:'https://rocket-007.github.io/BIO_page.html'}]
+    id: 'bio', number: '08', title: 'BIO — Battle It Out', category: 'Game development', year: '2020', featured: false,
+    description: 'A local multiplayer 2D platform shooter with shields, flying, scoreboards and a day and night cycle.',
+    role: 'Game development', tools: ['LÖVE2D', 'Lua'], cover: img('BIO/cover.png'),
+    gallery: ['BIO/bio_img6.png','BIO/bio_img8.png','BIO/bio_img1.png','BIO/bio_img3.png','BIO/bio_img5.png','BIO/bio_img0.1.png'].map(img),
+    github: 'https://github.com/Rocket-007/BIO-Battle-It-Out'
   },
   {
     id: '2d-blobs', number: '05', title: '2D Blobs', category: 'Game development', year: '2020', featured: false,

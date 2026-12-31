@@ -30,6 +30,20 @@ export const stories = {
     ],
   },
   
+  bio: {
+    paragraphs: [
+      'BIO mixes the shooting of 2D Blobs with the networking of WeDraw, plus a special sauce.',
+      'It connects devices locally and has shooting, a shield, flying and jumping, respawning, a scoreboard and a day and night cycle my brother asked for. It is not complete, but I love its mechanics and want to rebuild it.',
+    ],
+    steps: [
+      { image: img('BIO/bio_img0.1.png'), caption: 'Early days: darkness and two squares.' },
+      { image: img('BIO/bio_img1.png'), caption: 'Admin joins the game.' },
+      { image: img('BIO/bio_img3.png'), caption: 'Fixing a falling-through-the-ground bug.' },
+      { image: img('BIO/bio_img6.png'), caption: 'Adding the health bar, points and scoreboard.' },
+      { image: img('BIO/bio_img8.png'), caption: 'Admin in the lead.' },
+    ],
+  },
+  
   'where-to': {
     paragraphs: [
       'A temple runner built on [my phone](https://rocket-007.github.io/myPhoneSpec), using the classic [MODE-7](https://en.wikipedia.org/wiki/Mode_7) perspective trick. It introduced me to shaders and GLSL, with help from libraries shared on the [LÖVE forum](https://love2d.org/forums/viewforum.php?f=5).',
