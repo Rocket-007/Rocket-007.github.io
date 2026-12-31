@@ -491,7 +491,8 @@ function App() {
               <p>
                 I've built games with Godot and LÖVE2D, experimented with web
                 technologies and explored 3D modelling and animation in
-                Blender. I'm always looking for the next interesting problem to
+                Blender. I also build mobile apps with React Native and
+                 native Android (Java, Kotlin). I'm always looking for the next interesting problem to
                 solve.
               </p>
 
@@ -539,6 +540,14 @@ function App() {
                 'Python',
                 'Blender',
                 'Firebase',
+                'Android',
+                'Node.js',
+                'REST APIs',
+                'SQLite',
+                'Git & GitHub',
+                'Actions',
+                'Docker',
+                'Figma',
               ].map((skill) => (
                 <span key={skill}>{skill}</span>
               ))}
@@ -557,6 +566,48 @@ function App() {
           </div>
 
           <div className="experience-list">
+          <article>
+              <span className="experience-date">JUL 2026 — PRESENT</span>
+              <div>
+                <h3>Game Development Instructor</h3>
+                <p className="experience-company">
+                  SKYBIL · Enugu
+                </p>
+                <p>
+                  Working across customer relationships, sales and practical
+                  internet installation support in the telecommunications
+                  sector.
+                </p>
+                <div className="tag-row">
+                  <span className="tag">Customer relations</span>
+                  <span className="tag">Technical support</span>
+                  <span className="tag">Sales</span>
+                </div>
+              </div>
+              <span className="experience-type">PROFESSIONAL</span>
+            </article>
+
+            <article>
+              <span className="experience-date">SEP 2025 — PRESENT</span>
+              <div>
+                <h3>Data Processing Officer / NELFUND Desk Officer, IMT</h3>
+                <p className="experience-company">
+                  FiberOne Broadband · Port Harcourt
+                </p>
+                <p>
+                  Working across customer relationships, sales and practical
+                  internet installation support in the telecommunications
+                  sector.
+                </p>
+                <div className="tag-row">
+                  <span className="tag">Customer relations</span>
+                  <span className="tag">Technical support</span>
+                  <span className="tag">Sales</span>
+                </div>
+              </div>
+              <span className="experience-type">PROFESSIONAL</span>
+            </article>
+
             <article>
               <span className="experience-date">AUG 2024 — PRESENT</span>
               <div>
