@@ -4,13 +4,15 @@ const img = (path) => `${import.meta.env.BASE_URL}images/${path}`
 export const stories = {
   '2d-blobs': {
     paragraphs: [
-      'My first polished game, built entirely on [a phone](https://rocket-007.github.io/myPhoneSpec) while learning LÖVE2D and Lua.',
+      'My first polished game, built entirely on a phone (a vivo Y23L with under 1 GB of RAM) while learning LÖVE2D and Lua.',
       'Without a PC, map editing, debugging, enemy AI and APK signing were real challenges. I finished it in two months, with my younger brother (Rampage) helping greatly with the art.',
     ],
     steps: [
       { image: img('2dBlobs/2d-Blobs_survivalDebug_screen_0.png'), caption: 'Fixing a camera-scaling bug that clipped the screen.' },
       { image: img('2dBlobs/2d-Blobs_survivalDebug_screen_2.png'), caption: 'Debugging with variables printed on screen.' },
       { image: img('2dBlobs/2d-Blobs_survivalDebug_screen_3.png'), caption: 'Fixing shooting issues.' },
+      { image: img('PhoneSpec/phone1.jpg'), caption: 'The phone I built it on.' },
+      { image: img('PhoneSpec/spec1.png'), caption: 'Its specifications.' },
     ],
   },
 
