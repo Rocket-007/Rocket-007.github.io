@@ -34,7 +34,7 @@ export const projects = [
     description: 'A temple-runner-inspired game experiment using a MODE-7 perspective effect.',
     role: 'Game development', tools: ['LÖVE2D', 'Lua', 'GLSL'], cover: img('whereTo_img.gif'),
     gallery: ['WhereTo/gameHome.png','WhereTo/gameMain1.gif','WhereTo/gameMain3.png','WhereTo/gameCharacterSelect.png','WhereTo/gameCredits.png'].map(img),
-    videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/whereto'}]
+    videos: ['rHXhzfQLOZI'], github: 'https://github.com/Rocket-007/WhereTo', links: [{label:'Play / download',url:'https://rocket-007.itch.io/whereto'}, {label:'Download APK',url:'https://github.com/Rocket-007/WhereTo/releases/download/v1.3/Whereto.apk'}]
   },
   {
     id: 'ballsbeat', number: '06', title: 'BallsBeat', category: 'Game development', year: '2022', featured: false,
