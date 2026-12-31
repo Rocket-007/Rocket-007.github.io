@@ -10,9 +10,11 @@ export const projects = [
     videos: ['4GK0-CyN26I', '-M2kGyBO2YI'], links: [{label:'Play / download',url:'https://rocket-007.itch.io/somethingchat'}], github: 'https://github.com/Rocket-007/SomethingChat'
   },
   {
-    id: 'python', number: '12', title: 'Python Experiments', category: 'Software & apps', year: '—', featured: false,
-    description: 'A collection of small scripts and first-year college programming exercises.',
-    role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'), gallery: [img('dummy_thumbnail_python_img.png')]
+    id: 'python', number: '12', title: 'Python Experiments', category: 'Software & apps', year: '2021', featured: false,
+    description: 'First-year college programming exercises and other small scripts, including a GPA calculator and a guessing game.',
+    role: 'Programming practice', tools: ['Python'], cover: img('dummy_thumbnail_python_img.png'),
+    gallery: ['Python/MyGPAcalculator.png','Python/guessgame.png','Python/loginprob.png'].map(img),
+    github: 'https://github.com/Rocket-007/First-year-College-Class-Projects-2021-', links: [{label:'More Python scripts',url:'https://github.com/Rocket-007/Random-Python'}]
   },
   {
     id: 'afro-floor-runner', number: '01', title: 'Afro Floor Runner', category: 'Game development', year: '2023', featured: false,
