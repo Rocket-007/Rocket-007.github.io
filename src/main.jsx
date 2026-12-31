@@ -442,7 +442,7 @@ function App() {
             </h1>
 
             <p className="hero-intro">
-              I'm Charles — a developer exploring the space between games,
+              I'm Charles; a developer exploring the space between games,
               software and visual experiences. I like turning curious ideas into
               things people can actually use and play.
             </p>
